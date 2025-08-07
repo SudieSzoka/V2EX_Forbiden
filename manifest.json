@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "V2EX 屏蔽助手",
+  "version": "1.0",
+  "description": "在V2EX屏蔽指定关键词的帖子。",
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["https://v2ex.com/*", "https://www.v2ex.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://v2ex.com/*", "https://www.v2ex.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>V2EX 屏蔽助手</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 16px; width: 220px; }
+    #block-list { margin-top: 12px; }
+    .block-item { display: flex; justify-content: space-between; margin-bottom: 4px; }
+    .remove-btn { color: red; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <input type="text" id="block-input" placeholder="输入屏蔽词" style="width: 120px;">
+  <button id="add-btn">Add</button>
+  <div id="block-list"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
